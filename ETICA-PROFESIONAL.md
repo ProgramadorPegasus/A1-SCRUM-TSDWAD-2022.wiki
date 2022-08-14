@@ -1,0 +1,3 @@
+Se infringió la Ley 25326: Protección de los datos personales, art.1 (Objeto), art.5 (Consentimiento), art.9 (Seguridad de los datos) y art.10 (Deber de confidencialidad) y se aplicaría la Ley 26388 del Código Penal, art.8 Se puede denunciar vía web a la Agencia de Acceso a la información Pública en la sección de Protección de Datos Personales. 
+Tanto el dueño de la veterinaria como el programador son responsables por no controlar el tratamiento de los datos, su posterior publicación en la web y violar el deber de confidencialidad hacia los dueños de las mascotas.
+En caso de denuncia por parte de los dueños de las mascotas está contemplado en el código penal; detallado al comienzo. Se denuncia por incumplimiento Ley de Protección de Datos Personales.
